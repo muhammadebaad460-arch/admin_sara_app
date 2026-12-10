@@ -1,0 +1,69 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LOVE Admin Login</title>
+    <link rel="stylesheet" href="admin.css">
+</head>
+<body>
+
+    <div class="login-page">
+        <div class="login-card">
+
+            <div class="login-logo">♥</div>
+
+            <p class="login-label">PRIVATE ADMIN ACCESS</p>
+
+            <h1>Welcome Back</h1>
+
+            <p class="login-description">
+                Sign in to manage your LOVE proposal website.
+            </p>
+
+            <form id="adminLoginForm">
+
+                <div class="form-group">
+                    <label for="adminEmail">Email Address</label>
+                    <input
+                        type="email"
+                        id="adminEmail"
+                        placeholder="Enter admin email"
+                        required
+                    >
+                </div>
+
+                <div class="form-group">
+                    <label for="adminPassword">Password</label>
+                    <input
+                        type="password"
+                        id="adminPassword"
+                        placeholder="Enter password"
+                        required
+                    >
+                </div>
+
+                <p id="loginMessage" class="login-message"></p>
+
+                <button type="submit" class="login-button">
+                    Sign In <span>→</span>
+                </button>
+
+            </form>
+
+            <div class="login-footer">
+                <span>♥</span> LOVE ADMIN PANEL
+            </div>
+
+        </div>
+
+        <p class="copyright">
+            © 2026 LOVE Proposal. Private Administration.
+        </p>
+    </div>
+
+    <script type="module" src="admin.js"></script>
+
+</body>
+</html>

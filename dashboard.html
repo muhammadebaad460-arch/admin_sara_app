@@ -1,0 +1,202 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LOVE Admin Dashboard</title>
+    <link rel="stylesheet" href="admin.css">
+</head>
+<body>
+
+    <div class="admin-layout">
+
+        <!-- Sidebar -->
+        <aside class="admin-sidebar">
+
+            <div class="admin-brand">
+                <span class="brand-heart">♥</span>
+                <div>
+                    <h2>LOVE</h2>
+                    <small>ADMIN PANEL</small>
+                </div>
+            </div>
+
+            <nav class="admin-navigation">
+                <a href="dashboard.html" class="nav-link active">
+                    <span>▦</span> Dashboard
+                </a>
+
+                <a href="#responses" class="nav-link">
+                    <span>♡</span> Responses
+                </a>
+
+                <a href="#activity" class="nav-link">
+                    <span>◷</span> Activity History
+                </a>
+            </nav>
+
+            <div class="sidebar-bottom">
+                <div class="admin-profile">
+                    <div class="profile-avatar">A</div>
+                    <div>
+                        <strong>Administrator</strong>
+                        <small>Website Owner</small>
+                    </div>
+                </div>
+
+                <button class="logout-button" id="logoutButton">
+                    ↪ Logout
+                </button>
+            </div>
+
+        </aside>
+
+        <!-- Main Content -->
+        <main class="admin-main">
+
+            <header class="dashboard-header">
+                <div>
+                    <p class="header-label">LOVE PROPOSAL MANAGEMENT</p>
+                    <h1>Dashboard</h1>
+                    <p class="header-description">
+                        Welcome back! Here's your website overview.
+                    </p>
+                </div>
+
+                <div class="header-date" id="currentDate">
+                    Loading date...
+                </div>
+            </header>
+
+            <!-- Statistics -->
+            <section class="stats-grid">
+
+                <div class="stat-card">
+                    <div class="stat-icon total-icon">♡</div>
+                    <div>
+                        <p>Total Responses</p>
+                        <h2 id="totalResponses">0</h2>
+                        <small>All recorded responses</small>
+                    </div>
+                </div>
+
+                <div class="stat-card">
+                    <div class="stat-icon accepted-icon">✓</div>
+                    <div>
+                        <p>Accepted</p>
+                        <h2 id="acceptedResponses">0</h2>
+                        <small>Accepted responses</small>
+                    </div>
+                </div>
+
+                <div class="stat-card">
+                    <div class="stat-icon declined-icon">×</div>
+                    <div>
+                        <p>Declined</p>
+                        <h2 id="declinedResponses">0</h2>
+                        <small>Declined responses</small>
+                    </div>
+                </div>
+
+                <div class="stat-card">
+                    <div class="stat-icon latest-icon">◷</div>
+                    <div>
+                        <p>Latest Response</p>
+                        <h2 id="latestResponse">—</h2>
+                        <small id="latestResponseDate">No response yet</small>
+                    </div>
+                </div>
+
+            </section>
+
+            <!-- Response History -->
+            <section class="content-card" id="responses">
+
+                <div class="section-heading">
+                    <div>
+                        <h2>Response History</h2>
+                        <p>Sara's proposal responses will appear here.</p>
+                    </div>
+
+                    <button class="refresh-button" id="refreshResponses">
+                        ↻ Refresh
+                    </button>
+                </div>
+
+                <div class="table-wrapper">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>RESPONSE</th>
+                                <th>PERSON</th>
+                                <th>DATE</th>
+                                <th>TIME</th>
+                            </tr>
+                        </thead>
+
+                        <tbody id="responseTableBody">
+                            <tr>
+                                <td colspan="4" class="empty-state">
+                                    <span>♡</span>
+                                    <strong>No responses yet</strong>
+                                    <small>
+                                        Responses will appear here after
+                                        the database is connected.
+                                    </small>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+            </section>
+
+<!-- MESSAGE INBOX -->
+<section class="content-card" id="messageInbox">
+
+    <div class="section-heading">
+        <div>
+            <h2>♡ Message Inbox</h2>
+            <p>Messages and thoughts submitted through your website.</p>
+        </div>
+    </div>
+
+    <div id="messageList" class="message-list">
+        <div class="empty-activity">
+            No messages received yet.
+        </div>
+    </div>
+
+</section>
+
+            <!-- Activity -->
+            <section class="content-card activity-card" id="activity">
+
+                <div class="section-heading">
+                    <div>
+                        <h2>Recent Activity</h2>
+                        <p>Latest activity from your proposal website.</p>
+                    </div>
+                </div>
+
+                <div id="activityList" class="activity-list">
+                    <div class="empty-activity">
+                        No activity recorded yet.
+                    </div>
+                </div>
+
+            </section>
+
+            <footer class="dashboard-footer">
+                <span>♥</span> LOVE ADMIN PANEL
+                <p>© 2026 LOVE Proposal. All rights reserved.</p>
+            </footer>
+
+        </main>
+
+    </div>
+
+    <script type="module" src="admin.js"></script>
+</body>
+</html>
